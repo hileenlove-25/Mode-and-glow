@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mode & Glow | Curated Fashion, Skincare & Makeup Edits</title>
+  <meta name="description" content="Hand-picked skincare routines, everyday makeup favorites, and effortless fashion edits by Mode & Glow." />
+  
+  <!-- PASTE YOUR PINTEREST VERIFICATION META TAG RIGHT BELOW THIS LINE -->
+  <!-- Example: <meta name="p:domain_verify" content="your-code-here"/> -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --mauve-deep: #8D5E5E;
+      --rose-muted: #AE7C7E;
+      --rose-warm: #B07E7D;
+      --blush-soft: #CF9B98;
+      --blush-light: #D4A3A5;
+      --bg-cream: #FCF8F8;
+      --bg-card: #FFFFFF;
+      --text-dark: #3E2929;
+      --text-muted: #6E4F4F;
+      --border-soft: rgba(174, 124, 126, 0.25);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg-cream);
+      color: var(--text-dark);
+      line-height: 1.6;
+    }
+
+    h1, h2, h3, .brand-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    /* Top Disclosure Bar */
+    .top-bar {
+      background-color: var(--mauve-deep);
+      color: #FFF9F9;
+      text-align: center;
+      font-size: 0.78rem;
+      padding: 8px 16px;
+      letter-spacing: 0.03em;
+    }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: rgba(252, 248, 248, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .nav-container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .brand-logo {
+      font-size: 1.95rem;
+      color: var(--mauve-deep);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .brand-logo span {
+      font-style: italic;
+      color: var(--rose-warm);
+      font-weight: 500;
+    }
+
+    nav {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--text-dark);
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+
+    nav a:hover {
+      color: var(--mauve-deep);
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #F6E9E9 0%, #EBD4D5 55%, #DFBFC0 100%);
+      padding: 76px 24px;
+      text-align: center;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .hero-inner {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      background-color: rgba(255, 255, 255, 0.75);
+      color: var(--mauve-deep);
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 18px;
+      border: 1px solid var(--blush-soft);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.4rem, 5vw, 3.6rem);
+      color: var(--text-dark);
+      line-height: 1.15;
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      margin-bottom: 28px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background-color: var(--mauve-deep);
+      color: #FFFFFF;
+      padding: 13px 28px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.2s ease, transform 0.15s ease;
+      display: inline-block;
+    }
+
+    .btn-primary:hover {
+      background-color: #774C4C;
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background-color: #FFFFFF;
+      color: var(--mauve-deep);
+      padding: 13px 28px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+      border: 1px solid var(--rose-muted);
+      transition: all 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--mauve-deep);
+      color: #FFFFFF;
+    }
+
+    /* Section Containers */
+    .section {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 68px 24px;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 38px;
+    }
+
+    .section-header h2 {
+      font-size: 2.35rem;
+      color: var(--mauve-deep);
+      margin-bottom: 8px;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+    }
+
+    /* Category Filter Tabs */
+    .filter-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 36px;
+    }
+
+    .filter-btn {
+      background-color: #FFFFFF;
+      color: var(--text-muted);
+      border: 1px solid var(--blush-light);
+      padding: 10px 22px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      background-color: var(--mauve-deep);
+      color: #FFFFFF;
+      border-color: var(--mauve-deep);
+    }
+
+    /* Product Grid */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    .product-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 28px rgba(141, 94, 94, 0.12);
+    }
+
+    .product-img-wrap {
+      position: relative;
+      height: 250px;
+      background-color: #F4E7E7;
+      overflow: hidden;
+    }
+
+    .product-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .category-pill {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background-color: rgba(255, 255, 255, 0.92);
+      color: var(--mauve-deep);
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .product-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .product-body h3 {
+      font-size: 1.35rem;
+      color: var(--text-dark);
+      margin-bottom: 6px;
+    }
+
+    .product-body p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+      flex-grow: 1;
+    }
+
+    .shop-btn {
+      display: block;
+      text-align: center;
+      background-color: var(--rose-muted);
+      color: #FFFFFF;
+      text-decoration: none;
+      padding: 11px 16px;
+      border-radius: 10px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: background-color 0.2s ease;
+    }
+
+    .shop-btn:hover {
+      background-color: var(--mauve-deep);
+    }
+
+    /* Blog Section */
+    .blog-bg {
+      background-color: #F6ECEC;
+      border-top: 1px solid var(--border-soft);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 26px;
+    }
+
+    .blog-card {
+      background-color: #FFFFFF;
+      border-radius: 16px;
+      border: 1px solid var(--border-soft);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .blog-card img {
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+    }
+
+    .blog-content {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .blog-meta {
+      font-size: 0.76rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--rose-warm);
+      margin-bottom: 8px;
+    }
+
+    .blog-content h3 {
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+      color: var(--text-dark);
+    }
+
+    .blog-content p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+      flex-grow: 1;
+    }
+
+    .read-more-btn {
+      background: none;
+      border: none;
+      color: var(--mauve-deep);
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      text-align: left;
+      padding: 0;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    /* Newsletter / Freebie Box */
+    .newsletter-box {
+      background: linear-gradient(135deg, var(--mauve-deep), var(--rose-warm));
+      color: #FFFFFF;
+      border-radius: 20px;
+      padding: 48px 28px;
+      text-align: center;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .newsletter-box h2 {
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+    }
+
+    .newsletter-box p {
+      max-width: 560px;
+      margin: 0 auto 24px;
+      opacity: 0.92;
+      font-size: 0.95rem;
+    }
+
+    .newsletter-form {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      max-width: 480px;
+      margin: 0 auto;
+    }
+
+    .newsletter-form input {
+      flex: 1;
+      min-width: 220px;
+      padding: 13px 18px;
+      border-radius: 999px;
+      border: none;
+      font-size: 0.92rem;
+    }
+
+    .newsletter-form button {
+      background-color: #FCF8F8;
+      color: var(--mauve-deep);
+      border: none;
+      padding: 13px 24px;
+      border-radius: 999px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #EFE0E0;
+      color: var(--text-muted);
+      padding: 44px 24px;
+      text-align: center;
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border-soft);
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin: 14px 0 18px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: var(--mauve-deep);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .disclosure-text {
+      max-width: 740px;
+      margin: 0 auto;
+      font-size: 0.78rem;
+      line-height: 1.5;
+    }
+
+    /* Blog Modal */
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background-color: rgba(62, 41, 41, 0.65);
+      z-index: 200;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .modal-card {
+      background-color: #FFFFFF;
+      max-width: 680px;
+      width: 100%;
+      max-height: 85vh;
+      overflow-y: auto;
+      border-radius: 18px;
+      padding: 32px;
+      position: relative;
+    }
+
+    .close-modal {
+      position: absolute;
+      top: 18px;
+      right: 20px;
+      background: #F6ECEC;
+      border: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-size: 1.1rem;
+      color: var(--mauve-deep);
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Affiliate Disclosure Banner -->
+  <div class="top-bar">
+    Curated with love • This site contains affiliate links, meaning we may earn a small commission at no extra cost to you.
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand-logo">Mode <span>&amp;</span> Glow</a>
+      <nav>
+        <a href="#shop" onclick="filterProducts('all')">Shop All</a>
+        <a href="#shop" onclick="filterProducts('skincare')">Skincare</a>
+        <a href="#shop" onclick="filterProducts('makeup')">Makeup</a>
+        <a href="#shop" onclick="filterProducts('fashion')">Fashion &amp; Style</a>
+        <a href="#blog">The Edit (Blog)</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="hero-tag">Curated Beauty &amp; Style Edits</span>
+      <h1>Effortless style &amp; dewy skin, hand-picked for your daily routine.</h1>
+      <p>Discover viral beauty staples, barrier-loving skincare, and elevated wardrobe finds—all organized in one easy place to shop.</p>
+      <div class="hero-buttons">
+        <a href="#shop" class="btn-primary">Shop Featured Finds</a>
+        <a href="#blog" class="btn-secondary">Read The Beauty &amp; Style Blog</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shoppable Collections -->
+  <section id="shop" class="section">
+    <div class="section-header">
+      <h2>Shop By Category</h2>
+      <p>Filter our top-tested skincare, makeup, and outfit staples below.</p>
+    </div>
+
+    <div class="filter-tabs">
+      <button class="filter-btn active" data-filter="all" onclick="filterProducts('all')">All Finds</button>
+      <button class="filter-btn" data-filter="skincare" onclick="filterProducts('skincare')">Skincare</button>
+      <button class="filter-btn" data-filter="makeup" onclick="filterProducts('makeup')">Makeup</button>
+      <button class="filter-btn" data-filter="fashion" onclick="filterProducts('fashion')">Fashion &amp; Style</button>
+    </div>
+
+    <div class="product-grid" id="productGrid">
+      <!-- Skincare Item 1 -->
+      <article class="product-card" data-category="skincare">
+        <div class="product-img-wrap">
+          <span class="category-pill">Skincare</span>
+          <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=600&q=80" alt="Hydrating Peptide Glow Serum">
+        </div>
+        <div class="product-body">
+          <h3>Hydrating Peptide Glow Serum</h3>
+          <p>Lightweight glass-skin hydration that layers cleanly under SPF and foundation without pilling.</p>
+          <!-- REPLACE # WITH YOUR AMAZON / MAVELY / WALMART AFFILIATE LINK -->
+          <a href="#" target="_blank" rel="nofollow sponsored" class="shop-btn">Shop on Amazon →</a>
+        </div>
+      </article>
+
+      <!-- Makeup Item 1 -->
+      <article class="product-card" data-category="makeup">
+        <div class="product-img-wrap">
+          <span class="category-pill">Makeup</span>
+          <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=600&q=80" alt="Dusty Rose Lip & Cheek Tint">
+        </div>
+        <div class="product-body">
+          <h3>Dusty Rose Lip &amp; Cheek Tint</h3>
+          <p>A buildable, dewy mauve flush that melts into skin for an effortless five-minute makeup look.</p>
+          <!-- REPLACE # WITH YOUR AFFILIATE LINK -->
+          <a href="#" target="_blank" rel="nofollow sponsored" class="shop-btn">Shop on Amazon →</a>
+        </div>
+      </article>
+
+      <!-- Fashion Item 1 -->
+      <article class="product-card" data-category="fashion">
+        <div class="product-img-wrap">
+          <span class="category-pill">Fashion &amp; Style</span>
+          <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=600&q=80" alt="Ribbed Off-Shoulder Knit Sweater">
+        </div>
+        <div class="product-body">
+          <h3>Ribbed Off-Shoulder Knit Top</h3>
+          <p>Soft, flattering knit silhouette that pairs effortlessly with high-waisted wide-leg denim.</p>
+          <!-- REPLACE # WITH YOUR AFFILIATE LINK -->
+          <a href="#" target="_blank" rel="nofollow sponsored" class="shop-btn">Shop the Look →</a>
+        </div>
+      </article>
+
+      <!-- Skincare Item 2 -->
+      <article class="product-card" data-category="skincare">
+        <div class="product-img-wrap">
+          <span class="category-pill">Skincare</span>
+          <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80" alt="Ceramide Barrier Recovery Cream">
+        </div>
+        <div class="product-body">
+          <h3>Ceramide Barrier Recovery Cream</h3>
+          <p>Rich overnight moisture that calms redness and leaves skin bouncy by morning.</p>
+          <!-- REPLACE # WITH YOUR AFFILIATE LINK -->
+          <a href="#" target="_blank" rel="nofollow sponsored" class="shop-btn">Shop on Amazon →</a>
+        </div>
+      </article>
+
+      <!-- Makeup Item 2 -->
+      <article class="product-card" data-category="makeup">
+        <div class="product-img-wrap">
+          <span class="category-pill">Makeup</span>
+          <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=600&q=80" alt="Soft Glam Neutral Eye Palette">
+        </div>
+        <div class="product-body">
+          <h3>Soft Mauve &amp; Champagne Palette</h3>
+          <p>Buttery matte rose tones and micro-shimmers for daytime to date-night glam.</p>
+          <!-- REPLACE # WITH YOUR AFFILIATE LINK -->
+          <a href="#" target="_blank" rel="nofollow sponsored" class="shop-btn">Shop on Amazon →</a>
+        </div>
+      </article>
+
+      <!-- Fashion Item 2 -->
+      <article class="product-card" data-category="fashion">
+        <div class="product-img-wrap">
+          <span class="category-pill">Fashion &amp; Style</span>
+          <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=600&q=80" alt="Sculpted Minimalist Shoulder Bag">
+        </div>
+        <div class="product-body">
+          <h3>Sculpted Minimalist Shoulder Bag</h3>
+          <p>Designer-inspired structured silhouette with gold hardware under $40.</p>
+          <!-- REPLACE # WITH YOUR AFFILIATE LINK -->
+          <a href="#" target="_blank" rel="nofollow sponsored" class="shop-btn">Shop the Look →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Blog Section -->
+  <section id="blog" class="blog-bg">
+    <div class="section">
+      <div class="section-header">
+        <h2>The Mode &amp; Glow Blog</h2>
+        <p>In-depth product reviews, seasonal capsule guides, and beauty routines.</p>
+      </div>
+
+      <div class="blog-grid">
+        <article class="blog-card">
+          <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=700&q=80" alt="Morning Skincare Routine">
+          <div class="blog-content">
+            <span class="blog-meta">Skincare Edit</span>
+            <h3>5 Barrier-Repair Skincare Staples Worth Every Penny</h3>
+            <p>If your skin feels dry or irritated, strip back your routine to these five gentle, dermatologist-loved hydrators.</p>
+            <button class="read-more-btn" onclick="openPost(0)">Read Full Edit →</button>
+          </div>
+        </article>
+
+        <article class="blog-card">
+          <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=700&q=80" alt="Monochrome Rose Makeup">
+          <div class="blog-content">
+            <span class="blog-meta">Makeup Guide</span>
+            <h3>How to Nail the Monochrome Dusty Rose Makeup Trend</h3>
+            <p>Why matching your blush, lip liner, and eyeshadow creates an instant lifted, editorial finish in under 10 minutes.</p>
+            <button class="read-more-btn" onclick="openPost(1)">Read Full Edit →</button>
+          </div>
+        </article>
+
+        <article class="blog-card">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80" alt="Capsule Wardrobe Pieces">
+          <div class="blog-content">
+            <span class="blog-meta">Fashion &amp; Style</span>
+            <h3>10 Amazon Fashion Finds That Look Like Designer Pieces</h3>
+            <p>From tailored coats to satin evening bags, here are the highest-rated wardrobe upgrades on our radar this month.</p>
+            <button class="read-more-btn" onclick="openPost(2)">Read Full Edit →</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter / Lead Capture -->
+  <section class="section">
+    <div class="newsletter-box">
+      <h2>Get Weekly Beauty &amp; Style Edits</h2>
+      <p>Join our VIP list for weekly Amazon fashion roundups, viral beauty restock alerts, and exclusive dupe guides.</p>
+      <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thanks for subscribing! Connect this form to a free MailerLite or ConvertKit link anytime.');">
+        <input type="email" placeholder="Enter your email address..." required />
+        <button type="submit">Join Free</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <a href="#" class="brand-logo" style="font-size: 1.5rem;">Mode <span>&amp;</span> Glow</a>
+    <div class="footer-links">
+      <a href="https://www.pinterest.com" target="_blank">Pinterest</a>
+      <a href="https://www.instagram.com" target="_blank">Instagram</a>
+      <a href="https://www.tiktok.com" target="_blank">TikTok</a>
+    </div>
+    <p class="disclosure-text">
+      <strong>Affiliate Disclosure:</strong> Mode &amp; Glow participates in affiliate marketing programs, including the Amazon Services LLC Associates Program. When you click links on this site and make a purchase, we may earn a small commission at zero additional cost to you.
+    </p>
+  </footer>
+
+  <!-- Blog Reader Modal -->
+  <div class="modal-overlay" id="blogModal" onclick="if(event.target === this) closeModal()">
+    <div class="modal-card">
+      <button class="close-modal" onclick="closeModal()">✕</button>
+      <span class="blog-meta" id="modalCategory"></span>
+      <h2 id="modalTitle" style="font-size: 2rem; color: var(--mauve-deep); margin: 8px 0 16px;"></h2>
+      <div id="modalBody" style="color: var(--text-dark); font-size: 0.96rem; line-height: 1.75;"></div>
+    </div>
+  </div>
+
+  <script>
+    function filterProducts(category) {
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.filter === category);
+      });
+
+      document.querySelectorAll('.product-card').forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    const blogPosts = [
+      {
+        category: "Skincare Edit",
+        title: "5 Barrier-Repair Skincare Staples Worth Every Penny",
+        body: `
+          <p style="margin-bottom:14px;">Over-exfoliating and jumping between harsh actives can leave your skin tight and dull. Focusing on barrier repair brings back that natural, lit-from-within glow.</p>
+          <p style="margin-bottom:14px;"><strong>1. Peptide Hydrating Serum:</strong> Apply on damp skin right after cleansing to lock in water.</p>
+          <p style="margin-bottom:18px;"><strong>2. Ceramide Night Cream:</strong> Seal everything in with a rich ceramide moisturizer before bed.</p>
+          <a href="#shop" onclick="closeModal(); filterProducts('skincare');" class="btn-primary">Shop The Skincare Edit →</a>
+        `
+      },
+      {
+        category: "Makeup Guide",
+        title: "How to Nail the Monochrome Dusty Rose Makeup Trend",
+        body: `
+          <p style="margin-bottom:14px;">Using the same dusty mauve and rose tones across your cheeks, lips, and lids creates instant harmony and makes getting ready effortless.</p>
+          <p style="margin-bottom:18px;">Tap a cream rose tint onto the high points of your cheekbones, blend the excess across your eyelids, and finish with a hydrating lip oil.</p>
+          <a href="#shop" onclick="closeModal(); filterProducts('makeup');" class="btn-primary">Shop The Makeup Edit →</a>
+        `
+      },
+      {
+        category: "Fashion & Style",
+        title: "10 Amazon Fashion Finds That Look Like Designer Pieces",
+        body: `
+          <p style="margin-bottom:14px;">Elevated style comes down to fabric texture, clean tailoring, and neutral hardware rather than price tags.</p>
+          <p style="margin-bottom:18px;">Look for structured shoulder bags, heavy-knit off-shoulder tops, and gold-toned minimal jewelry to pull together any casual outfit.</p>
+          <a href="#shop" onclick="closeModal(); filterProducts('fashion');" class="btn-primary">Shop The Fashion Edit →</a>
+        `
+      }
+    ];
+
+    function openPost(index) {
+      const post = blogPosts[index];
+      document.getElementById('modalCategory').textContent = post.category;
+      document.getElementById('modalTitle').textContent = post.title;
+      document.getElementById('modalBody').innerHTML = post.body;
+      document.getElementById('blogModal').style.display = 'flex';
+    }
+
+    function closeModal() {
+      document.getElementById('blogModal').style.display = 'none';
+    }
+  </script>
+</body>
+</html>
